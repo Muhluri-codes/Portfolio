@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhluri Nhlanhla Rikhotso | Junior Web Developer Portfolio</title>
+  
+  <!-- Meta descriptions for SEO -->
+  <meta name="description" content="Portfolio of Muhluri Rikhotso - Junior Web Developer specializing in React, JavaScript, and modern web development.">
+  <meta name="keywords" content="web developer, JavaScript, React, frontend developer, portfolio, South Africa developer">
+  <meta name="author" content="Muhluri Nhlanhla Rikhotso">
+  
+  <!-- Open Graph for social sharing -->
+  <meta property="og:title" content="Muhluri Rikhotso | Junior Web Developer">
+  <meta property="og:description" content="Crafting polished web experiences with React, JavaScript, and modern UI.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yourportfolio.com">
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Skip to content link for accessibility -->
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    
+    <!-- Topbar -->
+    <header class="topbar" id="topbar">
+      <div class="container">
+        <div class="brand">
+          <a href="#hero" aria-label="Go to homepage">Muhluri Rikhotso</a>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="menu-icon"></span>
+          <span class="menu-icon"></span>
+          <span class="menu-icon"></span>
+        </button>
+        <nav class="nav-links" aria-label="Main navigation">
+          <ul>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#tech-tools" class="nav-link">Tech Stack</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section id="hero" class="hero-section" aria-labelledby="hero-heading">
+        <div class="container">
+          <div class="hero-panel">
+            <div class="hero-visual">
+              <div class="hero-card">
+                <img src="profile-photo.jpg" alt="Muhluri Nhlanhla Rikhotso - Junior Web Developer" class="hero-avatar" loading="lazy">
+              </div>
+            </div>
+            <div class="hero-copy">
+              <span class="eyebrow">Junior Web Developer & Creative Coder</span>
+              <h1 id="hero-heading" class="hero-title">
+                Crafting <span class="highlight">polished web experiences</span> with modern tools
+              </h1>
+              <p class="hero-text">
+                I build accessible, responsive interfaces that feel clean, intuitive, and performant using React, JavaScript, and modern CSS.
+              </p>
+              <div class="hero-actions">
+                <a href="#projects" class="primary-button">
+                  <span>View My Work</span>
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="secondary-button">
+                  <span>Get In Touch</span>
+                  <i class="fas fa-envelope"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section id="about" class="about-section" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Who I Am</span>
+            <h2 id="about-heading" class="section-title">About Me</h2>
+          </div>
+          <div class="about-container">
+            <div class="about-content">
+              <div class="about-intro">
+                <p class="about-lead">
+                  I'm a passionate <strong>junior web developer</strong> based in South Africa, focused on creating exceptional digital experiences.
+                </p>
+              </div>
+              <div class="about-details">
+                <div class="about-point">
+                  <div class="point-icon">
+                    <i class="fas fa-code"></i>
+                  </div>
+                  <div class="point-content">
+                    <h3>Clean, Maintainable Code</h3>
+                    <p>I write semantic HTML, modular CSS, and well-structured JavaScript that's easy to understand and maintain.</p>
+                  </div>
+                </div>
+                <div class="about-point">
+                  <div class="point-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                  </div>
+                  <div class="point-content">
+                    <h3>Responsive Design</h3>
+                    <p>I build websites that work beautifully on all devices, from mobile phones to desktop computers.</p>
+                  </div>
+                </div>
+                <div class="about-point">
+                  <div class="point-icon">
+                    <i class="fas fa-rocket"></i>
+                  </div>
+                  <div class="point-content">
+                    <h3>Continuous Learning</h3>
+                    <p>I'm constantly exploring new technologies and best practices to stay current in the fast-evolving web landscape.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education" class="education-section" aria-labelledby="education-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Knowledge & Certifications</span>
+            <h2 id="education-heading" class="section-title">Education & Courses</h2>
+          </div>
+          <div class="education-grid">
+            <article class="education-card">
+              <div class="education-icon">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <div class="education-content">
+                <h3>Full Software Stack Development</h3>
+                <p class="education-institution"><strong>FNB App Academy</strong> through <strong>IT Varsity</strong></p>
+                <p>Completed an intensive full-stack development program covering frontend, backend, and deployment methodologies.</p>
+                <span class="education-year">2025</span>
+              </div>
+            </article>
+            <article class="education-card">
+              <div class="education-icon">
+                <i class="fas fa-bug"></i>
+              </div>
+              <div class="education-content">
+                <h3>Software Quality Assurance Testing Bootcamp</h3>
+                <p class="education-institution"><strong>Udemy</strong></p>
+                <p>Gained comprehensive knowledge in software testing methodologies, test case development, and bug reporting.</p>
+                <span class="education-year">2024</span>
+              </div>
+            </article>
+            <article class="education-card">
+              <div class="education-icon">
+                <i class="fas fa-hotel"></i>
+              </div>
+              <div class="education-content">
+                <h3>Diploma in Hospitality Management</h3>
+                <p class="education-institution"><strong>University</strong></p>
+                <p>Developed strong communication, organization, and customer service skills through formal education.</p>
+                <span class="education-year">2022</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tech Stack Section -->
+      <section id="tech-tools" class="tech-section" aria-labelledby="tech-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Modern Tools for Modern Web Development</span>
+            <h2 id="tech-heading" class="section-title">Tech Stack & Tools</h2>
+          </div>
+          <div class="tech-grid">
+            <div class="tech-category">
+              <h3 class="tech-category-title">Core Technologies</h3>
+              <div class="tech-items">
+                <article class="tech-card">
+                  <div class="tech-icon" style="color: #e34f26;">
+                    <i class="fab fa-html5"></i>
+                  </div>
+                  <h4>HTML5</h4>
+                  <p>Semantic markup & accessibility</p>
+                </article>
+                <article class="tech-card">
+                  <div class="tech-icon" style="color: #1572b6;">
+                    <i class="fab fa-css3-alt"></i>
+                  </div>
+                  <h4>CSS3</h4>
+                  <p>Responsive design & animations</p>
+                </article>
+                <article class="tech-card">
+                  <div class="tech-icon" style="color: #f7df1e;">
+                    <i class="fab fa-js-square"></i>
+                  </div>
+                  <h4>JavaScript</h4>
+                  <p>ES6+ & modern features</p>
+                </article>
+                <article class="tech-card">
+                  <div class="tech-icon" style="color: #61dafb;">
+                    <i class="fab fa-react"></i>
+                  </div>
+                  <h4>React</h4>
+                  <p>Component-based development</p>
+                </article>
+              </div>
+            </div>
+            <div class="tech-category">
+              <h3 class="tech-category-title">Tools & Platforms</h3>
+              <div class="tech-items">
+                <article class="tech-card">
+                  <div class="tech-icon" style="color: #f05032;">
+                    <i class="fab fa-git-alt"></i>
+                  </div>
+                  <h4>Git</h4>
+                  <p>Version control & collaboration</p>
+                </article>
+                <article class="tech-card">
+                  <div class="tech-icon" style="color: #000;">
+                    <i class="fab fa-github"></i>
+                  </div>
+                  <h4>GitHub</h4>
+                  <p>Code hosting & project management</p>
+                </article>
+                <article class="tech-card">
+                  <div class="tech-icon" style="color: #00c7b7;">
+                    <i class="fas fa-cloud"></i>
+                  </div>
+                  <h4>Netlify</h4>
+                  <p>Static site deployment</p>
+                </article>
+                <article class="tech-card">
+                  <div class="tech-icon" style="color: #0078d4;">
+                    <i class="fas fa-code"></i>
+                  </div>
+                  <h4>VS Code</h4>
+                  <p>Primary development editor</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="projects-section" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">A Selection of Recent Work</span>
+            <h2 id="projects-heading" class="section-title">Projects</h2>
+          </div>
+          <div class="projects-grid">
+            <!-- To-Do List App -->
+            <article class="project-card">
+              <div class="project-image">
+                <div class="project-image-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                  <i class="fas fa-tasks"></i>
+                </div>
+              </div>
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-category">Web Application</span>
+                  <span class="project-year">2025</span>
+                </div>
+                <h3>To-Do List App</h3>
+                <p class="project-description">A modern task manager built with clean UI, drag-and-drop organization, and responsive behavior using vanilla JavaScript.</p>
+                <div class="project-tech">
+                  <span class="tech-tag">HTML</span>
+                  <span class="tech-tag">CSS</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Local Storage</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://thisismytodolistapp.netlify.app/" target="_blank" rel="noopener noreferrer" class="button button-outline">
+                    <i class="fas fa-external-link-alt"></i>
+                    Live Demo
+                  </a>
+                  <a href="https://github.com/Muhluri-codes/todo-list" target="_blank" rel="noopener noreferrer" class="button button-solid">
+                    <i class="fab fa-github"></i>
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Calculator App -->
+            <article class="project-card">
+              <div class="project-image">
+                <div class="project-image-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                  <i class="fas fa-calculator"></i>
+                </div>
+              </div>
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-category">Web Application</span>
+                  <span class="project-year">2025</span>
+                </div>
+                <h3>Calculator App</h3>
+                <p class="project-description">A responsive calculator with polished interactions and intuitive mobile-first design featuring advanced mathematical functions.</p>
+                <div class="project-tech">
+                  <span class="tech-tag">HTML</span>
+                  <span class="tech-tag">CSS</span>
+                  <span class="tech-tag">JavaScript</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://firstcalculatorapp.netlify.app/" target="_blank" rel="noopener noreferrer" class="button button-outline">
+                    <i class="fas fa-external-link-alt"></i>
+                    Live Demo
+                  </a>
+                  <a href="https://github.com/Muhluri-codes/calculator-app" target="_blank" rel="noopener noreferrer" class="button button-solid">
+                    <i class="fab fa-github"></i>
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Contact Book App -->
+            <article class="project-card">
+              <div class="project-image">
+                <div class="project-image-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                  <i class="fas fa-address-book"></i>
+                </div>
+              </div>
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-category">Web Application</span>
+                  <span class="project-year">2025</span>
+                </div>
+                <h3>Contact Book App</h3>
+                <p class="project-description">A dynamic contact manager demonstrating form handling, local storage, and real-time list updates with search functionality.</p>
+                <div class="project-tech">
+                  <span class="tech-tag">HTML</span>
+                  <span class="tech-tag">CSS</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">CRUD Operations</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://myfirstcontactbook.netlify.app/" target="_blank" rel="noopener noreferrer" class="button button-outline">
+                    <i class="fas fa-external-link-alt"></i>
+                    Live Demo
+                  </a>
+                  <a href="https://github.com/Muhluri-codes/contact-book" target="_blank" rel="noopener noreferrer" class="button button-solid">
+                    <i class="fab fa-github"></i>
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Pine City Zoo Website -->
+            <article class="project-card">
+              <div class="project-image">
+                <div class="project-image-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                  <i class="fas fa-tree"></i>
+                </div>
+              </div>
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-category">Multi-page Website</span>
+                  <span class="project-year">2025</span>
+                </div>
+                <h3>Pine City Zoo Website</h3>
+                <p class="project-description">A multi-page website concept designed for accessibility, intuitive navigation, and visual storytelling with responsive layouts.</p>
+                <div class="project-tech">
+                  <span class="tech-tag">HTML</span>
+                  <span class="tech-tag">CSS</span>
+                  <span class="tech-tag">Responsive Design</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://pinezoo-app.netlify.app/" target="_blank" rel="noopener noreferrer" class="button button-outline">
+                    <i class="fas fa-external-link-alt"></i>
+                    Live Demo
+                  </a>
+                  <a href="https://github.com/Muhluri-codes/pine-city-zoo" target="_blank" rel="noopener noreferrer" class="button button-solid">
+                    <i class="fab fa-github"></i>
+                    GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Let's Build Something Together</span>
+            <h2 id="contact-heading" class="section-title">Contact Me</h2>
+            <p class="section-subtitle">I'm currently open to junior web developer roles, internships, Learnerships and collaborative projects.</p>
+          </div>
+          <div class="contact-container">
+            <div class="contact-info">
+              <div class="contact-methods">
+                <div class="contact-method">
+                  <div class="method-icon">
+                    <i class="fas fa-envelope"></i>
+                  </div>
+                  <div class="method-content">
+                    <h3>Email</h3>
+                    <a href="mailto:Muhluririkhotso624@gmail.com" class="contact-link">Muhluririkhotso624@gmail.com</a>
+                    <p>Typically respond within 2-4 hours</p>
+                  </div>
+                </div>
+                <div class="contact-method">
+                  <div class="method-icon">
+                    <i class="fab fa-whatsapp"></i>
+                  </div>
+                  <div class="method-content">
+                    <h3>WhatsApp</h3>
+                    <a href="https://wa.me/27796762288" target="_blank" rel="noopener noreferrer" class="contact-link">+27 79 676 2288</a>
+                    <p>Available for quick questions</p>
+                  </div>
+                </div>
+                <div class="contact-method">
+                  <div class="method-icon">
+                    <i class="fab fa-linkedin"></i>
+                  </div>
+                  <div class="method-content">
+                    <h3>LinkedIn</h3>
+                    <a href="https://www.linkedin.com/in/muhluri-rikhotso-2b5b25168" target="_blank" rel="noopener noreferrer" class="contact-link">Connect on LinkedIn</a>
+                    <p>View my professional background</p>
+                  </div>
+                </div>
+              </div>
+              <div class="contact-social">
+                <p class="social-title">Follow me online:</p>
+                <div class="social-links">
+                  <a href="https://github.com/Muhluri-codes" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                  </a>
+                  <a href="https://www.linkedin.com/in/muhluri-rikhotso-2b5b25168" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                  </a>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-form-container">
+              <div class="contact-form-card">
+                <form id="contactForm" class="contact-form">
+                  <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your name">
+                  </div>
+                  <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your email">
+                  </div>
+                  <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="What is this regarding?">
+                  </div>
+                  <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project or opportunity..."></textarea>
+                  </div>
+                  <button type="submit" class="button button-solid form-submit">
+                    <span>Send Message</span>
+                    <i class="fas fa-paper-plane"></i>
+                  </button>
+                </form>
+                <div class="form-status" id="formStatus"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <a href="#hero" class="footer-logo">Muhluri Rikhotso</a>
+            <p class="footer-tagline">Junior Web Developer crafting modern web experiences</p>
+          </div>
+          <div class="footer-links">
+            <div class="footer-nav">
+              <h4>Navigation</h4>
+              <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#tech-tools">Tech Stack</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-social">
+              <h4>Connect</h4>
+              <div class="social-icons">
+                <a href="mailto:Muhluririkhotso624@gmail.com" aria-label="Email">
+                  <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://github.com/Muhluri-codes" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/muhluri-rikhotso-2b5b25168" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                  <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://wa.me/27796762288" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                  <i class="fab fa-whatsapp"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; <span id="currentYear"></span> Muhluri Nhlanhla Rikhotso. All rights reserved.</p>
+          <p>Designed and developed with <i class="fas fa-heart"></i> in South Africa</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" aria-label="Back to top">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
